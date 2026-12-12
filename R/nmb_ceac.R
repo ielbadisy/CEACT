@@ -62,7 +62,9 @@ computenmbceac <- function(x, data = NULL, wtp_range = seq(0, 100000, 1000),
 #' @export
 summary.nmb_ceac <- function(object, ...) {
   cat("Net Monetary Benefit and CEAC Summary\n")
-  cat("Formula: ", deparse(attr(object, "formula")), "\n", sep = "")
+  if (!is.null(attr(object, "formula"))) {
+    cat("Formula: ", deparse(attr(object, "formula")), "\n", sep = "")
+  }
   cat("WTP range: ", min(object$WTP), " to ", max(object$WTP), "\n\n", sep = "")
   print(utils::head(object, 10))
   invisible(object)
