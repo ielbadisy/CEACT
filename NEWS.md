@@ -1,3 +1,7 @@
+# CEACT 0.6.3
+
+* New `asbooticer()`: wraps incremental cost and effect replicates computed by any model, so that `computenmbceac()`, `plotceac()` and `plotceplane()` can be used on them.
+
 # CEACT 0.6.2
 
 * `booticer()` and `miboot()`: the ICER row now reports the observed ratio of mean differences, with no bootstrap mean, standard error or bias (a mean of ratios is unstable near zero incremental effect).
