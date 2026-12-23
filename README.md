@@ -1,6 +1,8 @@
 CEACT Package
 ================
 
+<img src="man/figures/logo.png" align="right" height="139" alt="CEACT hex logo: ears of wheat" />
+
 [![CRAN
 status](https://www.r-pkg.org/badges/version/CEACT)](https://CRAN.R-project.org/package=CEACT)
 
